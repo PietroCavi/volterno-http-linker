@@ -78,7 +78,7 @@ void translate(FILE* output_file){
             get_resources.items[i].function_name == NULL ? "NULL" : get_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
    
     fprintf(output_file,"\n");
 
@@ -97,7 +97,7 @@ void translate(FILE* output_file){
             post_resources.items[i].function_name == NULL ? "NULL" : post_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
 
     fprintf(output_file,"\n");
 
@@ -116,7 +116,7 @@ void translate(FILE* output_file){
             delete_resources.items[i].function_name == NULL ? "NULL" : delete_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
 
     fprintf(output_file,"\n");
 
@@ -135,7 +135,7 @@ void translate(FILE* output_file){
             put_resources.items[i].function_name == NULL ? "NULL" : put_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
 
     fprintf(output_file,"\n");
 
@@ -154,7 +154,7 @@ void translate(FILE* output_file){
             patch_resources.items[i].function_name == NULL ? "NULL" : patch_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
     
     fprintf(output_file,"\n");
 
@@ -177,7 +177,7 @@ void translate(FILE* output_file){
             get_resources.items[i].function_name == NULL ? "NULL" : get_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
    
     fprintf(output_file,"\n");
 
@@ -196,7 +196,7 @@ void translate(FILE* output_file){
             post_resources.items[i].function_name == NULL ? "NULL" : post_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
 
     fprintf(output_file,"\n");
 
@@ -215,7 +215,7 @@ void translate(FILE* output_file){
             delete_resources.items[i].function_name == NULL ? "NULL" : delete_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
 
     fprintf(output_file,"\n");
 
@@ -234,7 +234,7 @@ void translate(FILE* output_file){
             put_resources.items[i].function_name == NULL ? "NULL" : put_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
 
     fprintf(output_file,"\n");
 
@@ -253,6 +253,6 @@ void translate(FILE* output_file){
             patch_resources.items[i].function_name == NULL ? "NULL" : patch_resources.items[i].function_name);
         }
     }
-    fprintf(output_file,"}\n");
+    fprintf(output_file,"};\n");
 
 }

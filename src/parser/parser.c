@@ -223,7 +223,7 @@ void fileexpr(){
    
     // +10 just to be sure, man...
     char* full_path = calloc(strlen(current_tok.string)+strlen(current_root)+10,sizeof(char));
-    strcat(full_path,current_root);
+    strcat(full_path,strcmp(current_root,".")==0 ? "":current_root);
     strcat(full_path,"/");
     strcat(full_path,current_tok.string);
     free_tok(current_tok);
@@ -260,8 +260,8 @@ void direxpr(){
     
     // +10 just to be sure, man...
     char* full_path = calloc(strlen(current_tok.string)+strlen(current_root)+10,sizeof(char));
-    strcat(full_path,current_root);
-    strcat(full_path,"/");
+    strcat(full_path,strcmp(current_root,".")==0 ? "":current_root);
+    strcat(full_path,strcmp(current_root,".")==0 ? "":"/");
     strcat(full_path,current_tok.string);
     free_tok(current_tok);
     dir_resource.path = full_path;
